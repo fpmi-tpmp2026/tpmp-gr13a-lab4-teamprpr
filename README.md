@@ -9,12 +9,12 @@
 sudo apt install build-essential
 sudo apt install sqlite3 libsqlite3-dev
 ```
-3. Клонирование репозитория
+2. Клонирование репозитория
 ```
 git clone https://github.com/fpmi-tpmp2026/tpmp-gr13a-lab4-teamprpr.git
 cd tpmp-gr13a-lab4-teamprpr
 ```
-3.Сборка проекта:
+3. Сборка проекта:
 ```
 make all
 ```
